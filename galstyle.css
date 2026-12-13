@@ -1,0 +1,38 @@
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-image:url(../assignment3/ass3img/bg.jpg);
+  padding: 20px;
+}
+
+.title {
+  text-shadow: 4px 4px 4px darkgoldenrod;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.gallery {
+  display: grid;
+  /* grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));  */
+     grid-template:repeat(8,250px)/ repeat(auto-fit,minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}

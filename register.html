@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event Registration | College Event Management</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-secondary fixed-top position-sticky">
+<div class="container">
+<a class="navbar-brand" href="index.html">CampusConnect</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="event.html">Events</a>
+      <a class="nav-link" href="gallery.html">Gallery</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+       <a class="nav-link" href="login.html">Login</a>
+       <a class="nav-item ms-2">
+                        <button id="themeToggle" class="btn btn-outline-light btn-sm mt-1">
+                            <i class="fas fa-moon"></i>
+                        </button></a>
+</div>
+</nav>
+<hr>
+<h2 class="text-center mb-4">Event Registration Form</h2>
+
+<form onsubmit="registerSuccess(); return false;">
+
+<!-- STUDENT DETAILS -->
+ <form>
+<fieldset>
+<legend>Student Details</legend>
+
+<div class="row">
+<div class="col-md-6 mb-3">
+<label>Student Name</label>
+<input type="text" class="form-control" placeholder="Enter full name" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Roll Number</label>
+<input type="text" class="form-control" placeholder="Enter roll number" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>College Name</label>
+<input type="text" class="form-control" placeholder="Government Engineering College" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Department / Branch</label>
+<select class="form-control" required>
+<option value="">---Select Branch---</option>
+<option>CSE</option>
+<option>ECE</option>
+<option>EE</option>
+<option>ME</option>
+<option>Civil</option>
+</select>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Year</label>
+<select class="form-control" required>
+<option value="">---Select Year---</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+</div>
+</div>
+</fieldset>
+
+<!-- CONTACT DETAILS -->
+<fieldset>
+<legend>Contact Details</legend>
+
+<div class="row">
+<div class="col-md-6 mb-3">
+<label>Email ID</label>
+<input type="email" class="form-control" placeholder="example@gmail.com" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Mobile Number</label>
+<input type="tel" class="form-control" placeholder="10-digit mobile number" required>
+</div>
+</div>
+</fieldset>
+
+<!-- EVENT DETAILS -->
+<fieldset>
+<legend>Event Details</legend>
+
+<div class="row">
+<div class="col-md-6 mb-3">
+<label>Event Category</label>
+<select class="form-control" required>
+<option value="">Select Category</option>
+<option>Technical</option>
+<option>Sports</option>
+<option>Cultural</option>
+</select>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Event Name</label>
+<select class="form-control" required>
+<option value="">Select Event</option>
+<option>Hackathon</option>
+<option>Coding Contest</option>
+<option>Cricket</option>
+<option>Dance</option>
+<option>Singing</option>
+</select>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Participation Type</label>
+<select class="form-control">
+<option>Solo</option>
+<option>Group</option>
+</select>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Gender</label>
+<select class="form-control">
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</div>
+</div>
+</fieldset>
+
+<!-- DOCUMENT & AGREEMENT -->
+<fieldset>
+<legend>Declaration</legend>
+
+<div class="mb-3">
+<label>Upload College ID (Optional)</label>
+<input type="file" class="form-control">
+</div>
+
+<div class="form-check mb-3">
+<input class="form-check-input" type="checkbox" required>
+<label class="form-check-label">
+I hereby declare that the above information is correct.
+</label>
+</div>
+</fieldset>
+
+<div class="text-center">
+<button type="submit" class="btn btn-success px-4">Submit</button>
+<button type="reset" class="btn btn-secondary px-4">Reset</button>
+</div>
+
+</form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

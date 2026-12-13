@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us | College Event Management</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+<style>
+body{
+padding-top:70px;
+background:#f8f9fa;
+font-family:Arial;
+}
+.contact-box{
+background:#fff;
+padding:20px;
+border-radius:8px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+</style>
+
+<script>
+function msgSent(){
+alert("Thank you! Your message has been sent.");
+}
+</script>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+<div class="container">
+<a class="navbar-brand" href="index.html">CollegeEvent</a>
+</div>
+</nav>
+
+<div class="container my-5">
+<h2 class="text-center mb-4">Contact Us</h2>
+
+<div class="row">
+
+<!-- CONTACT DETAILS -->
+<div class="col-md-5">
+<div class="contact-box mb-4">
+<h4>College Address</h4>
+<p>
+Government Engineering College, Sheikhpura<br>
+Bihar, India
+</p>
+
+<h5>Email</h5>
+<p>collegeevents@gec.ac.in</p>
+
+<h5>Phone</h5>
+<p>+91 9876543210</p>
+
+<h5>Office Timing</h5>
+<p>Mon – Fri : 10:00 AM – 5:00 PM</p>
+</div>
+</div>
+
+<!-- CONTACT FORM -->
+<div class="col-md-7">
+<div class="contact-box">
+<h4>Send Us a Message</h4>
+
+<form onsubmit="msgSent(); return false;">
+<div class="mb-3">
+<label>Name</label>
+<input type="text" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label>Email</label>
+<input type="email" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label>Mobile Number</label>
+<input type="tel" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>Subject</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>Message</label>
+<textarea class="form-control" rows="4" required></textarea>
+</div>
+
+<button type="submit" class="btn btn-success">Send Message</button>
+</form>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+&copy; 2025 College Event Management System
+</footer>
+
+</body>
+</html>
+
