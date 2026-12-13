@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Event Management</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-secondary position-sticky">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CampusConnect</a>
+    <div class="navbar-nav ms-auto">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="event.html">Events</a>
+      <a class="nav-link" href="gallery.html">Gallery</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+       <a class="nav-link" href="login.html">Login</a>
+        <a class="nav-item ms-2">
+                        <button id="themeToggle" class="btn btn-outline-light btn-sm mt-1">
+                            <i class="fas fa-moon"></i>
+                        </button></a>
+    </div>
+</nav>
+
+
+<section class="hero text-center text-white">
+  <h1>Welcome to College Event Management</h1>
+  <p>Manage • Participate • Celebrate</p>
+  <a href="event.html" class="btn btn-warning">Explore Events</a>
+</section>
+
+<div class="width-100 margin-top-50">
+  <div class="container">
+    <div class="width-33">
+      <div class="latest-news">
+        <div class="heading-sect">
+          <h3 class="head-title">Latest News</h3>
+        </div>
+        <marquee direction="up">
+          <ul class="latest-news-ul">
+            <li>Dandiya Night <a href="#">more detail</a></li>
+            <li> Pre-Diwali<a href="#">more detail</a></li>
+            <li>Fresher Party<a href="#">more detail</a></li>
+          </ul>
+        </marquee>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<br>
+
+<div class="width-100 margin-top-50">
+  <div class="container">
+    <div class="width-33">
+      <div class="upcoming-event">
+        <div class="heading-sect">
+          <h3 class="head-title">upcoming-event</h3>
+        </div>
+        <marquee direction="up">
+          <ul class="upcoming-event-list">
+            <li>umang-photos<a href="#">more detail</a></li>
+            <li> swarswati-puja-photos<a href="#">more detail</a></li>
+          </ul>
+        </marquee>
+      </div>
+    </div>
+  </div>
+
+</div>
+<br>
+
+<div class="width-100 margin-top-50">
+  <div class="container">
+    <div class="width-33">
+      <div class="upcoming-event">
+        <div class="heading-sect">
+          <h3 class="head-title">Notic Board</h3>
+        </div>
+        <marquee direction="up">
+          <ul class="notice-board">
+            <li>upcoming-umang-photos<a href="#">more detail</a></li>
+            <li> upcoming-swarswati-puja-photos<a href="#">more detail</a></li>
+          </ul>
+        </marquee>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<br>
+
+
+<footer class="footer">
+        <div class="container">
+            <h2 class="fw-bold mb-4">Next Big Event Starts In:</h2>
+            <div class="row justify-content-center" id="timer">
+                <div class="col-3 col-md-2"><div class="p-3 bg-white shadow rounded"><span id="days" class="display-6 fw-bold text-primary">00</span><br><small>Days</small></div></div>
+                <div class="col-3 col-md-2"><div class="p-3 bg-white shadow rounded"><span id="hours" class="display-6 fw-bold text-primary">00</span><br><small>Hours</small></div></div>
+                <div class="col-3 col-md-2"><div class="p-3 bg-white shadow rounded"><span id="minutes" class="display-6 fw-bold text-primary">00</span><br><small>Minutes</small></div></div>
+                <div class="col-3 col-md-2"><div class="p-3 bg-white shadow rounded"><span id="seconds" class="display-6 fw-bold text-primary">00</span><br><small>Seconds</small></div></div>
+            </div>
+        </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

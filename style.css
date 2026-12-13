@@ -1,0 +1,76 @@
+body {
+  background-color: #f8fafc;
+}
+
+.hero {
+  background: linear-gradient(to right, #e9ebef, #6A11cb);
+  padding: 80px;
+  background-image: url(./image.png);
+}
+
+.footer {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.card {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode .bg-light {
+    background-color: #1f1f1f !important;
+    color: #ffffff;
+}
+
+body.dark-mode .card {
+    background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #333;
+}
+
+body.dark-mode .card-title i {
+    color: #fff !important; /* Icons become white in dark mode */
+}
+    .about-hero {
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 70px 20px;
+      text-align: center;
+    }
+    .about-card {
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+    .about-card:hover {
+      background-color: chartreuse;
+      padding-left: 5px;
+      transition: 1s;
+      transform: translateY(-6px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+    .icon {
+      font-size: 35px;
+      color: #0d6efd;
+      margin-bottom: 10px;
+    }
+
+ul{
+  list-style-type: none;
+}
+
+fieldset{
+border:2px solid #040404;
+padding:20px;
+margin-bottom:25px;
+border-radius:8px;
+
+}
+
